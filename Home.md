@@ -1,4 +1,5 @@
 # Welcome to the SciNet wiki!
+Per #2, we're going to focus on null-results and replications. Not sure where else to toss this info, so feel free to reorganize.
 
 # Proposed Features
 This is completely open to discussion. I've just taken a pass on it.
@@ -6,13 +7,13 @@ This is completely open to discussion. I've just taken a pass on it.
 ## MVP
 1. Referencing of articles already published elsewhere along with metadata (authors, institution, tags, etc)
 2. Citation parsing and dependency tracking based on citations
-3. Plain-text and tag-based searching 
-4. Recognition and tracking of replication studies
-5. Categorization of articles, i.e. medical, physics, etc
-6. Publishing guidelines appropriate for each category
+3. Article hosting
+4. Plain-text and tag-based searching 
+5. Recognition and tracking of replication studies
+6. Categorization of articles, i.e. medical, physics, etc
+7. Publishing guidelines appropriate for each category
 
 ## Phase 1
-1. Article hosting
 2. Peer reviewing system
 3. Article analytics
 
