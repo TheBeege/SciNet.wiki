@@ -12,10 +12,11 @@ This is completely open to discussion. I've just taken a pass on it.
 5. Recognition and tracking of replication studies
 6. Categorization of articles, i.e. medical, physics, etc
 7. Publishing guidelines appropriate for each category
+8. Articles and authors are tied to institutions throughout time, such that if an author publishes one article at institution A and another at institution B, both the article and author are correctly tied to the institution at the time of the articles
 
 ## Phase 1
-2. Peer reviewing system
-3. Article analytics
+1. Peer reviewing system
+2. Article analytics
 
 ## Phase 2
 1. News feed system
