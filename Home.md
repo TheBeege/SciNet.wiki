@@ -24,3 +24,7 @@ This is completely open to discussion. I've just taken a pass on it.
 
 ## Undecided features
 1. Discussion
+
+# Sources of Inspiration
+* [SciShow - Is science reliable?](https://www.youtube.com/watch?v=VcgO2v3JjCU&feature=share)
+* [Vox - the 7 biggest problems facing science](http://www.vox.com/2016/7/14/12016710/science-challeges-research-funding-peer-review-process)
