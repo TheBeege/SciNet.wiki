@@ -9,8 +9,7 @@ This is completely open to discussion. I've just taken a pass on it.
 2. Citation parsing and dependency tracking based on citations
 3. Article hosting
 4. Plain-text and tag-based searching 
-5. Recognition and tracking of replication studies
-5a. Replication studies will be identified by tags determined by the authors
+5. Recognition and tracking of replication studies - Replication studies will be identified by tags determined by the authors
 6. Categorization of articles, i.e. medical, physics, etc
 7. Publishing guidelines appropriate for each category
 8. Articles and authors are tied to institutions throughout time, such that if an author publishes one article at institution A and another at institution B, both the article and author are correctly tied to the institution at the time of the articles
